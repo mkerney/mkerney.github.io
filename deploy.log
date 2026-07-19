@@ -1,0 +1,50 @@
+
+> mkerney-portfolio@1.0.0 deploy
+> npm run build && gh-pages -d dist
+
+
+> mkerney-portfolio@1.0.0 build
+> tsc -b && vite build && node scripts/generate-sitemap.js
+
+vite v7.3.6 building client environment for production...
+transforming...
+✓ 2106 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/registerSW.js                          0.13 kB
+dist/manifest.webmanifest                   0.33 kB
+dist/index.html                             1.64 kB │ gzip:  0.70 kB
+dist/assets/index-B4JavWMg.css             25.72 kB │ gzip:  5.33 kB
+dist/assets/users-D3wBvSNk.js               0.31 kB │ gzip:  0.23 kB
+dist/assets/routes-TR445nnp.js              0.65 kB │ gzip:  0.38 kB
+dist/assets/routes-BIMEibQn.js              0.65 kB │ gzip:  0.38 kB
+dist/assets/schools-MSu-veg2.js             0.69 kB │ gzip:  0.31 kB
+dist/assets/cars-C2jdpMGr.js                0.76 kB │ gzip:  0.32 kB
+dist/assets/routes-BCNc8Qxv.js              0.92 kB │ gzip:  0.47 kB
+dist/assets/routes-CKKnQqeO.js              0.92 kB │ gzip:  0.46 kB
+dist/assets/Table-km-ZUkND.js               0.97 kB │ gzip:  0.41 kB
+dist/assets/SchoolsDirectory-BjouJmc7.js    1.52 kB │ gzip:  0.74 kB
+dist/assets/CarsCatalog-yVXz8zx9.js         1.60 kB │ gzip:  0.77 kB
+dist/assets/SchoolsHome-DgIdsS3h.js         2.02 kB │ gzip:  0.89 kB
+dist/assets/DashboardHome-DdClZwJI.js       2.14 kB │ gzip:  1.04 kB
+dist/assets/CarsHome-C16TiaoR.js            2.24 kB │ gzip:  0.99 kB
+dist/assets/InventoryHome-C37DNwvV.js       3.01 kB │ gzip:  1.22 kB
+dist/assets/ProjectLayout-DyMwW-n7.js       4.25 kB │ gzip:  1.68 kB
+dist/assets/vendor-Ci7SuOAz.js            104.52 kB │ gzip: 35.30 kB
+dist/assets/motion-C7zCrjeM.js            127.06 kB │ gzip: 41.75 kB
+dist/assets/index-DRQ8HgWv.js             221.66 kB │ gzip: 69.78 kB
+✓ built in 1.54s
+
+PWA v1.3.0
+mode      generateSW
+precache  29 entries (1211.87 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-9c191d2f.js
+Generated sitemap with 8 URLs.
+ProcessError: fatal: a branch named 'gh-pages' already exists
+
+    at ChildProcess.<anonymous> (/Users/mohankerney/Documents/Work/mkerney/mkerney.github.io/node_modules/gh-pages/lib/git.js:42:16)
+    at ChildProcess.emit (node:events:508:20)
+    at maybeClose (node:internal/child_process:1084:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
