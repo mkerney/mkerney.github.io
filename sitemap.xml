@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://mkerney.github.io/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mkerney.github.io/404</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mkerney.github.io/cars</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mkerney.github.io/cars/catalog</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mkerney.github.io/schools</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mkerney.github.io/schools/directory</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mkerney.github.io/inventory</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://mkerney.github.io/dashboard</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+</urlset>

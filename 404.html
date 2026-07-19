@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting…</title>
+    <script>
+      // GitHub Pages SPA fallback: preserve path and query on reload.
+      (function () {
+        var segment = 1;
+        var location = window.location;
+        var redirect = location.origin + location.pathname.replace(/\/$/, '');
+        var path = location.pathname.split('/').slice(segment).join('/').replace(/~and~/g, '&');
+        var query = location.search ? location.search.slice(1).replace(/~and~/g, '&') : '';
+        var hash = location.hash || '';
+        var restored = redirect + '/?p=' + encodeURIComponent('/' + path + (query ? '?' + query : '') + hash);
+        location.replace(restored);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
