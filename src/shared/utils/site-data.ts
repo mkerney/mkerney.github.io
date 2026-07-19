@@ -1,14 +1,14 @@
 import type { ProfileData, SkillCategory } from '@/types/project';
 
 export const profile: ProfileData = {
-  name: 'Mohan Kerney',
-  title: 'Software Engineer & Builder',
-  bio: 'I design and ship modern web applications with a focus on clean architecture, performance, and delightful user experiences. This portfolio hosts multiple independent projects from a single GitHub Pages deployment.',
+  name: 'K. MOHAN',
+  title: 'Front-End / Web Application / User Interaction Developer',
+  bio: '10+ years of experience in UI Development and complete component development using Front End technologies. Specialized in gathering product requirements, pixel-perfect UI implementation, and leading teams on large-scale web applications. Expert in HTML5, CSS3, JavaScript, React, and responsive design with proven track record at Paysafe:Group.',
   location: 'Hyderabad, India',
-  email: 'hello@mkerney.dev',
+  email: 'mohan900080460l@gmail.com',
   github: 'https://github.com/mkerney',
   linkedin: 'https://linkedin.com/in/mkerney',
-  avatar: '/avatar.svg',
+  avatar: '/avatar.png',
 };
 
 export const skills: SkillCategory[] = [
