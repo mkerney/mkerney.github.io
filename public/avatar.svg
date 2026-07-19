@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg)"/>
+  <circle cx="240" cy="180" r="72" fill="rgba(255,255,255,0.18)"/>
+  <rect x="120" y="280" width="240" height="120" rx="24" fill="rgba(255,255,255,0.12)"/>
+  <text x="240" y="350" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="28" font-weight="700">Mohan Kerney</text>
+</svg>
