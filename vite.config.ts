@@ -1,55 +1,26 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import { VitePWA } from 'vite-plugin-pwa';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-// User/org GitHub Pages site (mkerney.github.io) is served from root.
-const base = '/';
-
+// The portfolio is the GitHub Pages user site (mkerney.github.io), served from the root.
+// Each extra app is built into dist/<name>/ and served at /<name>/.
 export default defineConfig({
-  base,
-  plugins: [
-    react(),
-    VitePWA({
-      registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'robots.txt'],
-      manifest: {
-        name: 'Mohan Kerney — Portfolio',
-        short_name: 'Portfolio',
-        description: 'Multi-project portfolio hosted on GitHub Pages',
-        theme_color: '#6366f1',
-        background_color: '#0f172a',
-        display: 'standalone',
-        icons: [
-          {
-            src: 'favicon.svg',
-            sizes: 'any',
-            type: 'image/svg+xml',
-            purpose: 'any',
-          },
-        ],
-      },
-      workbox: {
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,webp,woff2}'],
-        navigateFallback: '/index.html',
-      },
-    }),
-  ],
+  base: '/',
+  plugins: [react()],
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
     },
   },
-  build: {
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom', 'react-router-dom'],
-          motion: ['framer-motion'],
-        },
+  server: {
+    // In dev, the old site runs on its own server (npm run dev:backup) at /backup.
+    proxy: {
+      '/backup': {
+        target: 'http://127.0.0.1:5174',
+        changeOrigin: true,
       },
     },
   },

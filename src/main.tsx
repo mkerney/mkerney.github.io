@@ -1,19 +1,20 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { AppRouter } from '@/App';
-import { ThemeProvider } from '@/shared/hooks/useTheme';
-import { ToastProvider } from '@/shared/hooks/useToast';
-import { restoreSpaRoute } from '@/shared/utils/spa-fallback';
-import '@/shared/styles/globals.css';
+import { App } from '@/App';
+import { ThemeProvider } from '@/hooks/useTheme';
+import '@/styles/globals.css';
 
-restoreSpaRoute();
+// Deep links that came back through 404.html carry ?p=<path>. This site is one page,
+// so drop the parameter and keep the URL clean.
+const params = new URLSearchParams(window.location.search);
+if (params.has('p')) {
+  window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+}
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ThemeProvider>
-      <ToastProvider>
-        <AppRouter />
-      </ToastProvider>
+      <App />
     </ThemeProvider>
   </StrictMode>,
 );

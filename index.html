@@ -4,11 +4,14 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Mohan Kerney — Software engineer portfolio with multiple interactive projects." />
+    <meta
+      name="description"
+      content="Mohan Kerney — front-end developer in Hyderabad. React and TypeScript interfaces, plus a collection of live web apps."
+    />
     <meta name="theme-color" content="#6366f1" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Mohan Kerney — Portfolio" />
-    <meta property="og:description" content="Explore cars, schools, inventory, and dashboard projects." />
+    <meta property="og:description" content="Front-end developer. React and TypeScript. Live apps included." />
     <meta property="og:url" content="https://mkerney.github.io/" />
     <meta property="og:image" content="https://mkerney.github.io/og-image.svg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -18,7 +21,24 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <title>Mohan Kerney — Portfolio</title>
+    <title>Mohan Kerney — Front-End Developer</title>
+    <script>
+      // The previous site registered a service worker. Remove it so this site is served fresh.
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (registrations) {
+          registrations.forEach(function (registration) {
+            registration.unregister();
+          });
+        });
+        if (window.caches) {
+          caches.keys().then(function (keys) {
+            keys.forEach(function (key) {
+              caches.delete(key);
+            });
+          });
+        }
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

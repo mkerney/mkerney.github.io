@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface: 248 250 252;
+    --surface-elevated: 255 255 255;
+    --border: 226 232 240;
+    --muted: 100 116 139;
+    --accent: 99 102 241;
+    --accent-foreground: 255 255 255;
+    color-scheme: light;
+  }
+
+  .dark {
+    --surface: 15 23 42;
+    --surface-elevated: 30 41 59;
+    --border: 51 65 85;
+    --muted: 148 163 184;
+    --accent: 129 140 248;
+    --accent-foreground: 15 23 42;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply min-h-screen bg-surface font-sans text-slate-900 antialiased dark:text-slate-100;
+    font-family:
+      'Inter',
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      'Segoe UI',
+      sans-serif;
+  }
+
+  ::selection {
+    @apply bg-accent/30 text-slate-900 dark:text-white;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-surface;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-2xl border border-border bg-surface-elevated/70 shadow-glass backdrop-blur-glass;
+  }
+
+  .section-heading {
+    @apply text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl;
+  }
+
+  .section-subheading {
+    @apply mt-3 max-w-2xl text-base text-muted sm:text-lg;
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full border border-border bg-surface-elevated/60 px-3 py-1 text-xs font-medium text-muted;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

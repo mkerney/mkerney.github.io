@@ -5,13 +5,13 @@ const SITE_URL = 'https://mkerney.github.io';
 
 const paths = [
   '/',
-  '/404',
-  '/cars',
-  '/cars/catalog',
-  '/schools',
-  '/schools/directory',
-  '/inventory',
-  '/dashboard',
+  '/backup/',
+  '/backup/cars',
+  '/backup/cars/catalog',
+  '/backup/schools',
+  '/backup/schools/directory',
+  '/backup/inventory',
+  '/backup/dashboard',
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -19,7 +19,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${paths
   .map(
     (path) => `  <url>
-    <loc>${SITE_URL}${path === '/' ? '/' : path}</loc>
+    <loc>${SITE_URL}${path}</loc>
     <changefreq>weekly</changefreq>
   </url>`,
   )
