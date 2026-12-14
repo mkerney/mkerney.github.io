@@ -5,31 +5,31 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://mkerney.github.io/404</loc>
+    <loc>https://mkerney.github.io/backup/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://mkerney.github.io/cars</loc>
+    <loc>https://mkerney.github.io/backup/cars</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://mkerney.github.io/cars/catalog</loc>
+    <loc>https://mkerney.github.io/backup/cars/catalog</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://mkerney.github.io/schools</loc>
+    <loc>https://mkerney.github.io/backup/schools</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://mkerney.github.io/schools/directory</loc>
+    <loc>https://mkerney.github.io/backup/schools/directory</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://mkerney.github.io/inventory</loc>
+    <loc>https://mkerney.github.io/backup/inventory</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://mkerney.github.io/dashboard</loc>
+    <loc>https://mkerney.github.io/backup/dashboard</loc>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>

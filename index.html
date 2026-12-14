@@ -4,11 +4,14 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Mohan Kerney — Software engineer portfolio with multiple interactive projects." />
+    <meta
+      name="description"
+      content="K. Mohan — front-end and user interaction developer in Hyderabad. 10+ years of UI work, with live web apps."
+    />
     <meta name="theme-color" content="#6366f1" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Mohan Kerney — Portfolio" />
-    <meta property="og:description" content="Explore cars, schools, inventory, and dashboard projects." />
+    <meta property="og:title" content="K. Mohan — Front-End Developer" />
+    <meta property="og:description" content="Front-end and user interaction developer with 10+ years of UI experience." />
     <meta property="og:url" content="https://mkerney.github.io/" />
     <meta property="og:image" content="https://mkerney.github.io/og-image.svg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -18,12 +21,27 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <title>Mohan Kerney — Portfolio</title>
-    <script type="module" crossorigin src="/assets/index-DRQ8HgWv.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/vendor-Ci7SuOAz.js">
-    <link rel="modulepreload" crossorigin href="/assets/motion-C7zCrjeM.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-B4JavWMg.css">
-  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+    <title>K. Mohan — Front-End Developer</title>
+    <script>
+      // The previous site registered a service worker. Remove it so this site is served fresh.
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (registrations) {
+          registrations.forEach(function (registration) {
+            registration.unregister();
+          });
+        });
+        if (window.caches) {
+          caches.keys().then(function (keys) {
+            keys.forEach(function (key) {
+              caches.delete(key);
+            });
+          });
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-D6WyxLPv.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-we73fGb1.css">
+  </head>
   <body>
     <div id="root"></div>
   </body>

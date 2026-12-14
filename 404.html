@@ -4,16 +4,15 @@
     <meta charset="UTF-8" />
     <title>Redirecting…</title>
     <script>
-      // GitHub Pages SPA fallback: preserve path and query on reload.
+      // GitHub Pages serves this file for every unknown path.
+      // /backup/... belongs to the archived React app, which restores its own routes
+      // from the ?p= parameter. Everything else goes back to the one-page portfolio.
       (function () {
-        var segment = 1;
-        var location = window.location;
-        var redirect = location.origin + location.pathname.replace(/\/$/, '');
-        var path = location.pathname.split('/').slice(segment).join('/').replace(/~and~/g, '&');
-        var query = location.search ? location.search.slice(1).replace(/~and~/g, '&') : '';
-        var hash = location.hash || '';
-        var restored = redirect + '/?p=' + encodeURIComponent('/' + path + (query ? '?' + query : '') + hash);
-        location.replace(restored);
+        var path = window.location.pathname + window.location.search + window.location.hash;
+        var target = /^\/backup(\/|$)/.test(window.location.pathname)
+          ? '/backup/?p=' + encodeURIComponent(path)
+          : '/?p=' + encodeURIComponent(path);
+        window.location.replace(target);
       })();
     </script>
   </head>
